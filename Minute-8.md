@@ -12,8 +12,8 @@ We have already started developing some initial version of some services (e.g. G
 ## Time ⏳
 ### 45h
 ## Work Assignment 😶‍🌫️
-- [ ] Develop the acceptance tests
-- [ ] Develop the necessary OpenAPI files (for users and questions) to fulfil the requirements
-- [ ] Divide the workload of the uncompleted documentation points
+- Develop the acceptance tests
+- Develop the necessary OpenAPI files (for users and questions) to fulfil the requirements
+- Divide the workload of the uncompleted documentation points
 ## Decisions taken 🧠 
 - The game statistics are updated once the game is finished
