@@ -1,4 +1,4 @@
-# Minute 8 - Mockup approval & LLM specs modification
+# Minute 10
 ## Context 📖
 We have already started developing some initial version of some services (e.g. Game Service). We have to approve some mock-ups so that we can start developing the front-end components.
 ## Participants ⛷️⛷️
