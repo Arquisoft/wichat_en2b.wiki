@@ -16,3 +16,4 @@
 - [Minute 10 ‐ 2025‐03‐18](/wiki/Minute-10---2025-03-18)
 
 # 📎Decision Log⚒️
+- [Decision 1 - Usage of Java and SpringBoot](/wiki/Decision-1-(Rejected)-‐-Usage-of-Java-and-SpringBoot-framework)
