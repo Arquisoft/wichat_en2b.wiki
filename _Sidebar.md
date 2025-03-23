@@ -4,7 +4,7 @@
 
 # 📝Team Minutes
 - [Minute 1 ‐ 2025‐01‐28](https://github.com/Arquisoft/wichat_en2b/wiki/Minute-1-%E2%80%90-2025%E2%80%9001%E2%80%9028)
-  - [Minute 1.1 ‐ 2025‐01‐29](Minute-1.1---2025-01-29)
+  - [Minute 1.1 ‐ 2025‐01‐29](./Minute-1.1---2025-01-29)
 - [Minute 2 ‐ 2025‐02‐03](/wiki/Minute-2---2025-02-03)
 - [Minute 3 ‐ 2025‐01‐11](/wiki/Minute-3---2025-01-11)
 - [Minute 4 ‐ 2025‐02‐17](/wiki/Minute-4---2025-02-17)
