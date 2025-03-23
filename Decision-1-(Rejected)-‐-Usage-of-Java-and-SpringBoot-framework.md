@@ -1,7 +1,7 @@
 > [!NOTE]
-> This decision was rejected in [Decision 2](/wiki/Decision 2 - Usage of Node.js)
+> This decision was rejected in [Decision 2](./Decision-2-%E2%80%90-Usage-of-Node.js)
 
-We have discussed in the [Minute 1] the possible usage of Java language and the SpringBoot framework in our project development.
+We have discussed in the [Minute 1](./Minute-1-%E2%80%90-2025‐01‐28) the possible usage of Java language and the SpringBoot framework in our project development.
 
 ## Pros
 - We are familiarized with the usage of Java and static typed languages
