@@ -2,7 +2,7 @@
 
 ## [🏡Home](Home)
 
-## [📝Team Minutes]
+# 📝Team Minutes
 - [Minute 1 ‐ 2025‐01‐28](/wiki/Minute-1---2025-01-28)
   - [Minute 1.1 ‐ 2025‐01‐29](/wiki/Minute-1.1---2025-01-29)
 - [Minute 2 ‐ 2025‐02‐03](/wiki/Minute-2---2025-02-03)
@@ -15,4 +15,4 @@
 - [Minute 9 ‐ 2025‐03‐11](/wiki/Minute-9---2025-03-11)
 - [Minute 10 ‐ 2025‐03‐18](/wiki/Minute-10---2025-03-18)
 
-## [📎Decision Log⚒️](Decisions)
+# 📎Decision Log⚒️
