@@ -2,8 +2,7 @@ In the [Minute 1.1](./Minute-1.1-%E2%80%90-2025‐01‐28) we have finally decid
 
 ## Pros
 - Practicing and learning JavaScript technologies: Node.js, Express, React, ...
-- JavaScript performance is quite good and fast
-- JavaScript is related with agile developments 
+- JavaScript is related with agile web developments for short-medium projects as ours.
 
 ## Cons
 - Rejecting static typing and using a dynamic typed language (more error prone)
