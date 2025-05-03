@@ -19,5 +19,4 @@
 
 
 # 📎Decision Log⚒️
-- [Decision 2 - Usage of Node.js](./Decision-2-%E2%80%90-Usage-of-Node.js)
-- ~[Decision 1 - Usage of Java and SpringBoot](./Decision-1-(Rejected)-%E2%80%90-Usage-of-Java-and-SpringBoot-framework)~
+- [Discussion - Architectual Decisions](https://github.com/Arquisoft/wichat_en2b/discussions/79)
